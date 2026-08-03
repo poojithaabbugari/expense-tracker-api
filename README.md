@@ -119,3 +119,32 @@ This opens the interactive Swagger UI.
   "date": "2026-07-31"
 }
 ```
+
+---
+
+## 🧪 Testing
+
+Run all tests using:
+
+```bash
+pytest
+```
+
+---
+
+## 🔮 Future Improvements
+
+- Database integration (MongoDB/MySQL)
+- User authentication
+- Expense update functionality
+- Monthly analytics dashboard
+- Export expenses to CSV
+
+---
+
+## 👩‍💻 Author
+
+**Poojitha Abbugari**
+
+- GitHub: https://github.com/poojithaabbugari
+- LinkedIn: https://www.linkedin.com/in/poojitha-abbugari-1a384234a/
